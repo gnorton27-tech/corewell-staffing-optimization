@@ -1,0 +1,7 @@
+COREWELL HEALTH | EDUCATIONAL DECISION SUPPORT
+Scenario: Normal operations
+Recommended action: modeled option 43: 10 regular, 0 overtime and 0 agency nurses.
+Expected outcomes: $5,760 per shift; modeled safety proxy 88.20; coverage 1.64x.
+Reasoning: balanced priority; budget <= $10,000, proxy >= 85, coverage >= 1.2x, supplemental nurses <= 3. All constraints pass. 6 candidates pass.
+Alternatives and tradeoffs: Next ranked option 63 costs $9,204 with proxy 91.77. Lower cost may sacrifice modeled safety; greater coverage can increase expense.
+Risks: synthetic inputs, variable demand, no clinical validation or actual Corewell rates. Obtain acuity, staffing and financial review before any operational use.

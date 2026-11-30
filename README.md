@@ -1,4 +1,4 @@
-# Corewell Health — Phase 1 Staffing Optimization
+# Corewell Health — Phase 1 and 2 Staffing Optimization
 
 Educational multi-objective optimization of 100 **synthetic** hospital staffing scenarios. Not actual Corewell Health data or clinically validated patient safety estimates.
 
@@ -31,3 +31,6 @@ Run the notebook to see counts, examples, comparison table, and charts. Syntheti
 2. Add synthetic dataset and validation.
 3. Implement Pareto analysis and strategy comparison.
 4. Add figures, documentation, and dependencies.
+
+## Phase 2
+The agent filters budget, safety proxy, coverage and supplemental staffing constraints, recomputes the feasible frontier and ranks options using five rules. Tests normal operations, budget cuts and demand surge. Outputs: `data/phase2_scenarios.csv`, `data/SOURCE_DOCUMENTATION.md`, `FINAL_RECOMMENDATION.txt`, and six PNG figures in `images/` (two Phase 1, four Phase 2). See notebook for thresholds, sensitivity analysis, limitations and verification.
