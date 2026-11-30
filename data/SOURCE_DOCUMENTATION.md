@@ -1,0 +1,4 @@
+Generated with NumPy RNG seed 42 and the prompt: “Generate 100 reproducible synthetic hospital staffing scenarios for a classroom multi-objective optimization exercise, with regular/overtime/agency nurses, 12-hour shifts, demand hours, modeled costs, and a clearly labeled unvalidated safety proxy. Use fixed random seed 42; do not represent figures as actual Corewell Health data.”
+Assumed hourly rates: regular $48, overtime $72, agency $95 (not verified Corewell rates). Regular nurses 7–15; overtime nurses 0–6; agency nurses 0–5; demand 70–110 nursing hours. Modeled proxy: `clip(100*(1-exp(-1.3*min(available_hours/demand_hours,2.5))) - 1.5*overtime_nurses - 0.8*agency_nurses,0,100)`. No actual patient outcomes were used.
+
+Research context: https://psnet.ahrq.gov/primer/nursing-and-patient-safety and https://www.ecfr.gov/current/title-42/section-482.23. Thresholds are hypothetical; sources do not establish their numerical values.

@@ -1,0 +1,4 @@
+scenario,feasible_count,scenario_id,regular_nurses,overtime_nurses,agency_nurses,staffing_cost_usd,safety_proxy_score
+Normal operations,6,43,10,0,0,5760,88.2
+Budget cut,1,43,10,0,0,5760,88.2
+Demand surge,4,82,15,1,1,10644,93.82
